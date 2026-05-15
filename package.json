@@ -2,7 +2,7 @@
   "name": "test-app",
   "version": "1.0.0",
   "dependencies": {
-    "express": "4.17.1",
+    "express": "5.2.1",
     "react": "16.8.0",
     "lodash": "4.17.11",
     "axios": "0.18.0",
